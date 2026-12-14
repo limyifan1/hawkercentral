@@ -59,8 +59,8 @@
     "vercel": "19.0.1"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "NODE_OPTIONS=--openssl-legacy-provider react-scripts start",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "lint": "npm run lint:eslint && npm run lint:prettier",
@@ -99,7 +99,7 @@
   },
   "copyright.owner": "limyifan1 <limyifan1@gmail.com>",
   "engines": {
-    "node": ">=16.0.0 <17.0.0"
+    "node": "24.x"
   },
   "husky": {
     "hooks": {
